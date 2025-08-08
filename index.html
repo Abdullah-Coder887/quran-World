@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quran World Online Academy</title>
+    <link rel="icon" type="image/png" href="Assets/logo.png">
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .hero-slider {
+      position: relative;
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: background-image 1s ease-in-out;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .hero-content {
+      z-index: 3;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+  </style>
+  <style>
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.whatsapp-float img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover img {
+  transform: scale(1.1);
+}
+
+/* Tooltip Styling */
+.whatsapp-float .tooltip {
+  visibility: hidden;
+  opacity: 0;
+  background-color: #25D366;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+  padding: 6px 10px;
+  position: absolute;
+  right: 70px;
+  bottom: 10px;
+  white-space: nowrap;
+  transition: opacity 0.3s ease;
+  font-size: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.whatsapp-float:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+</style>
+  <style>
+    body {
+     /* background: #032620;*/
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .pricing-section {
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .pricing-section h2 {
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      /* background-color: #fff; */
+      color: #000 !important;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .price {
+      font-size: 60px;
+      font-weight: bold;
+      color:#4e8885 !important ;
+    }
+   
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+
+    .card ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .btn-register {
+      background-color: #4e8885;
+      color: white;
+      border-radius: 0;
+      padding: 10px 20px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .btn-register:hover {
+      background-color: #0e6d60;
+    }
+     .monthly-heading{
+      color: #4e8885 !important;
+    }
+    .degree-image{
+      width: 90%;
+      height: 90vh;
+      margin-left: 5% !important;
+      margin-bottom: 15px;
+      margin-top: 15px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div><strong>QURAN WORLD ONLINE ACADEMY</strong></div>
+      <div>
+        <i class="bi bi-telephone-fill"></i> +92 346 7288874
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+  </div>
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top" data-aos="fade-down">
+    <div class="container position-relative">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="Assets/logo.png" alt="Logo">
+      </a>
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" onclick="toggleNavbar()">
+        <i class="bi bi-list"></i>
+      </button>
+      <!-- Collapsible Navbar -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Close Button for Mobile -->
+        <div class="close-btn d-lg-none" onclick="toggleNavbar()">
+          <i class="bi bi-x-lg"></i>
+        </div>
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mt-4 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">COURSES</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="noorani-qaida.html">Noorani Qaida</a></li>
+              <li><a class="dropdown-item" href="tajweed.html">Tajweed</a></li>
+              <li><a class="dropdown-item" href="Quran-memorization.html">Quran Memorization</a></li>
+              <li><a class="dropdown-item" href="Quran-translation.html">Quran Translation</a></li>
+              <li><a class="dropdown-item" href="quran-tafseer.html">Quran Tafseer</a></li>
+              <li><a class="dropdown-item" href="hifz.html">Hifz</a></li>
+              <li><a class="dropdown-item" href="ahadees.html">Ahadees</a></li>
+              <li><a class="dropdown-item" href="fiqh.html">Fiqh</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">CONTACT US</a></li>
+        </ul>
+        <!-- Free Trial Button -->
+        <a href="FreeTrial/free-trial.html" class="free-trial-btn mt-3 mt-lg-0">FREE TRIAL</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section -->
+  <section id="hero" class="d-flex align-items-center justify-content-center text-center text-white">
+    <div class="overlay"></div>
+    <div class="content container" data-aos="zoom-in">
+      <h1 class="display-4 fw-bold">Welcome to Quran World</h1>
+      <p class="lead">Learn Quran online with certified and experienced teachers from anywhere in the world.</p>
+      <div class="mt-4">
+        <a href="FreeTrial/free-trial.html" class="btn btn-warning btn-outline-light me-3 hero-btn">Join Now</a>
+        <a href="#about" class="btn btn-outline-light hero-btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+<a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+  <img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" alt="WhatsApp">
+  <span class="tooltip">Chat with us on WhatsApp</span>
+</a>
+  <!-- ABOUT SECTION -->
+  <section class="about-section py-5 bg-light" id="about">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Text Content -->
+        <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+          <h2 class="text-primary fw-bold">Welcome to Quran World Academy</h2>
+          <p class="lead mt-3">
+            At <strong>Quran World Academy</strong>, we provide Quranic education with certified teachers
+            worldwide. Learn Tajweed, Hifz, and Islamic Studies through flexible online classes.
+          </p>
+          <p>
+            Our mission is to guide students of all ages in understanding and connecting with
+            the Quran. Start your journey from the comfort of your home, at your own pace.
+          </p>
+        </div>
+
+        <!-- Image -->
+        <div class="col-md-6 text-center" data-aos="fade-left">
+          <img src="Assets/3.png" alt="About e-Quran" class="img-fluid rounded shadow"
+            style="max-height: 400px; object-fit: cover;" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOUSE US -->
+  <!-- Why Choose Us Section -->
+  <div class="container py-5" id="why-choose-us">
+    <div class="text-center mb-5" data-aos="fade-down">
+      <h2 class="text-success fw-bold why-choose-heading">Why Choose Us</h2>
+      <p class="text-muted">
+        Here’s why students and parents prefer <strong>Quran World Academy</strong>.
+      </p>
+    </div>
+
+    <div class="row">
+      <!-- Feature Card 1 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-chalkboard-teacher icon-color "></i></div>
+          <h5 class="fw-bold">Qualified Teachers</h5>
+          <p class=" why-choose-para">Learn from certified and experienced Quran instructors.</p>
+        </div>
+      </div>
+
+      <!-- Feature Card 2 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-quran icon-color"></i></div>
+          <h5 class="fw-bold">Interactive Quran Learning</h5>
+          <p class="why-choose-para">Live classes with personalized and structured learning plans.</p>
+        </div>
+      </div>
+
+      <!-- Feature Card 3 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-clock icon-color"></i></div>
+          <h5 class="fw-bold">Flexible Scheduling</h5>
+          <p class="why-choose-para">Choose class times that suit your routine — anytime, anywhere.</p>
+        </div>
+      </div>
+
+      <!-- Feature Card 4 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-star icon-color"></i></div>
+          <h5 class="fw-bold">Proven Results</h5>
+          <p class="why-choose-para">High success rates and satisfied families across the globe.</p>
+        </div>
+      </div>
+
+      <!-- Feature Card 5 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-laptop-house icon-color"></i></div>
+          <h5 class="fw-bold">Learn from Home</h5>
+          <p class="why-choose-para">Comfort of home-based Quran education with no compromise on quality.</p>
+        </div>
+      </div>
+
+      <!-- Feature Card 6 -->
+      <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="500">
+        <div class="card h-100 shadow-sm border-0 text-center p-3 why-card">
+          <div class="icon mb-3 text-success fs-1"><i class="fas fa-user-shield icon-color"></i></div>
+          <h5 class="fw-bold">Safe & Secure</h5>
+          <p class="why-choose-para">Secure online platform ensuring a safe learning environment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COURSE CARDS -->
+
+  <section class="py-5 bg-light" id="courses">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-down">
+        <h2 class="fw-bold course-heading">Our Quran Courses</h2>
+        <p class="text-muted">Choose a course that suits your learning goals.</p>
+      </div>
+      <div class="row">
+
+        <!-- CARD TEMPLATE - Repeat this 8 times -->
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card course-card h-100 border-0">
+            <img src="Assets/noorani-qaida.jpeg" class="card-img-top" alt="Quran Reading">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Noorani Qaida</h5>
+              <p class="card-text small">
+                Learn the basics of Arabic letters, pronunciation, and reading the Quran fluently.</p>
+              <div class="mt-auto">
+                <a href="noorani-qaida.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course btn-course-free-trial">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,2" class="card-img-top" alt="Tajweed Course">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Quran Memorization (Hifz)</h5>
+              <p class="card-text small">
+                Memorize the Holy Quran with proper guidance and daily revision plans.</p>
+              <div class="mt-auto">
+                <a href="Quran-memorization.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,3" class="card-img-top" alt="Hifz Course">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Quran Translation</h5>
+              <p class="card-text small">
+                Understand the meanings of Quranic verses through word-by-word translation.</p>
+              <div class="mt-auto">
+                <a href="Quran-translation.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,4" class="card-img-top" alt="Nazra Course">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Quran with Tajweed</h5>
+              <p class="card-text small">
+                Recite the Quran with correct pronunciation and Tajweed rules.</p>
+              <div class="mt-auto">
+                <a href="tajweed.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="500">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,5" class="card-img-top" alt="Quran Translation">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Quran Tafseer</h5>
+              <p class="card-text small">
+                Explore the deeper meanings and context of Quranic verses with detailed explanations.</p>
+              <div class="mt-auto">
+                <a href="quran-tafseer.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,6" class="card-img-top" alt="Islamic Studies">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Hifz Course</h5>
+              <p class="card-text small">
+                Dedicated course to help students memorize the entire Quran with accuracy and consistency.</p>
+              <div class="mt-auto">
+                <a href="hifz.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="700">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,7" class="card-img-top" alt="Kids Quran Course">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Fiqa Course</h5>
+              <p class="card-text small">
+                Learn Islamic jurisprudence (Fiqh) including daily life rulings and practices.</p>
+              <div class="mt-auto">
+                <a href="fiqh.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="800">
+          <div class="card course-card h-100 border-0">
+            <img src="https://source.unsplash.com/400x200/?quran,8" class="card-img-top" alt="Female Tutor Course">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title ">Ahadees Course</h5>
+              <p class="card-text small">
+                Study authentic Hadiths and understand the teachings of Prophet Muhammad (PBUH).</p>
+              <div class="mt-auto">
+                <a href="ahadees.html" class="btn btn-sm  btn-course me-2">More Info</a>
+                <a href="FreeTrial/free-trial.html" class="btn btn-sm btn-course-free-trial btn-course">Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- MONTHLY FEE -->
+   
+  <section class="pricing-section" id="pricing">
+    <div class="container">
+      <h2 data-aos="fade-down " class="monthly-heading">Monthly Fee</h2>
+      <div class="row justify-content-center g-4">
+
+        <!-- Plan 1 -->
+        <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="card p-4">
+            <h5>3 Days Plan</h5>
+            <div class="price">$30</div>
+            <ul>
+              <li>Free Registration</li>
+              <li>3 Classes in a Week</li>
+              <li>12 Classes in a Month</li>
+              <li>30 Minutes Class</li>
+              <li>One to One Classes</li>
+              <li>24/7 Classes</li>
+            </ul>
+            <a href="/FreeTrial/free-trial.html" class="btn btn-register">Register Now</a>
+          </div>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="card p-4">
+            <h5>4 Days Plan</h5>
+            <div class="price">$40</div>
+            <ul>
+              <li>Free Registration</li>
+              <li>4 Classes in a Week</li>
+              <li>16 Classes in a Month</li>
+              <li>30 Minutes Class</li>
+              <li>One to One Classes</li>
+              <li>24/7 Classes</li>
+            </ul>
+            <a href="/FreeTrial/free-trial.html" class="btn btn-register">Register Now</a>
+          </div>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="card p-4">
+            <h5>5 Days Plan</h5>
+            <div class="price">$50</div>
+            <ul>
+              <li>Free Registration</li>
+              <li>5 Classes in a Week</li>
+              <li>20 Classes in a Month</li>
+              <li>30 Minutes Class</li>
+              <li>One to One Classes</li>
+              <li>24/7 Classes</li>
+            </ul>
+            <a href="/FreeTrial/free-trial.html" class="btn btn-register">Register Now</a>
+          </div>
+        </div>
+
+        <!-- Plan 4 -->
+        <div class="col-md-3 col-sm-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="card p-4">
+            <h5>Weekend Plan</h5>
+            <div class="price">$30</div>
+            <ul>
+              <li>Free Registration</li>
+              <li>2 Classes in a Week</li>
+              <li>8 Classes in a Month</li>
+              <li>30 Minutes Class</li>
+              <li>One to One Classes</li>
+              <li>24/7 Classes</li>
+            </ul>
+            <a href="/FreeTrial/free-trial.html" class="btn btn-register">Register Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faqs">
+    <div class="container">
+      <div class="faq-header" data-aos="fade-down">
+        <h2 class="text-heading-faqs fw-bold">Frequently Asked Questions</h2>
+        <p class="text-dark">Get answers to common queries about e-Quran Academy</p>
+      </div>
+
+      <div class="accordion" id="faqAccordion">
+
+        <!-- FAQ 1 -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+          <h2 class="accordion-header" id="faq1-heading">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1"
+              aria-expanded="true" aria-controls="faq1">
+              <i class="fas fa-question-circle me-2 text-success-"></i> What courses do you offer?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse show" aria-labelledby="faq1-heading"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              We offer Tajweed, Hifz, Noorani Qaida, Islamic Studies, and Quran translation courses for all age groups.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+          <h2 class="accordion-header" id="faq2-heading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2"
+              aria-expanded="false" aria-controls="faq2">
+              <i class="fas fa-chalkboard-teacher me-2 text-success-"></i> Are your teachers qualified?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faq2-heading"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, all our teachers are certified, experienced, and fluent in English, Urdu, and Arabic.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+          <h2 class="accordion-header" id="faq3-heading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3"
+              aria-expanded="false" aria-controls="faq3">
+              <i class="fas fa-laptop-house me-2 text-success-"></i> How do online classes work?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faq3-heading"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Classes are conducted via Zoom/Skype at your preferred schedule. Materials are shared online and progress
+              is tracked.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+          <h2 class="accordion-header" id="faq4-heading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4"
+              aria-expanded="false" aria-controls="faq4">
+              <i class="fas fa-coins me-2 text-success-"></i> Is there a free trial?
+            </button>
+          </h2>
+          <div id="faq4" class="accordion-collapse collapse" aria-labelledby="faq4-heading"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes! We offer a 3-day free trial so you can experience our teaching before enrolling.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="500">
+          <h2 class="accordion-header" id="faq5-heading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5"
+              aria-expanded="false" aria-controls="faq5">
+              <i class="fas fa-globe me-2 text-success-"></i> Do you teach internationally?
+            </button>
+          </h2>
+          <div id="faq5" class="accordion-collapse collapse" aria-labelledby="faq5-heading"
+            data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, our services are available worldwide including USA, UK, Canada, Australia, and Gulf countries.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+<img src="Assets/Degree.jpg" alt="" class="degree-image">
+
+
+  <!-- FOOTER START-->
+  <!-- Footer -->
+  <footer class="footer bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+
+        <!-- About -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold">
+            <img src="Assets/logo.png" alt="" srcset="" width="100" height="100" class="text-footer">Quran World
+          </h5>
+          <p class="text-muted ">
+            Learn Quran online with certified teachers. Flexible timing, secure learning, and structured plans for all
+            ages.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-link me-2"></i>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html"
+                class="text-light text-decoration-none">Home</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html#about"
+                class="text-light text-decoration-none">About</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="#"
+                class="text-light text-decoration-none">Courses</a></li>
+            <!-- <li><i class="fas fa-angle-right text-warning me-2"></i><a href="#"
+                class="text-light text-decoration-none">Gallery</a></li> -->
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="contact.html"
+                class="text-light text-decoration-none">Contact</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="FreeTrial/free-trial.html"
+                class="text-light text-decoration-none">Free Trial</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-headset me-2"></i>Contact Us</h5>
+          <p><i class="fas fa-phone-alt text-footer me-2"></i>+92 346 7288874</p>
+          <p><i class="fas fa-envelope text-footer me-2"></i>info@quranworld.com</p>
+          <p><i class="fas fa-map-marker-alt text-footer me-2"></i>Lahore, Pakistan</p>
+
+          <!-- Social Media -->
+          <div class="mt-3">
+            <a href="#" class="social-icon facebook me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram me-3 fs-5"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon twitter me-3 fs-5"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon youtube fs-5"><i class="fab fa-youtube"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <hr class="bg-secondary" />
+
+      <div class="text-center text-muted">
+        &copy; <span id="year"></span> Quran World. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <!-- JS Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+  <script>
+    // Array of background image URLs
+    const images = [
+      "Assets/1.png",
+      "Assets/2.png",
+      "Assets/3.png",
+      "Assets/4.png"
+    ];
+
+    let currentIndex = 0;
+    const heroSection = document.querySelector('.hero-slider');
+
+    function changeBackground() {
+      heroSection.style.backgroundImage = `url('${images[currentIndex]}')`;
+      currentIndex = (currentIndex + 1) % images.length;
+    }
+
+    // Start slideshow
+    changeBackground(); // set first image immediately
+    setInterval(changeBackground, 2000); // change every 2 seconds
+  </script>
+   <!-- Bootstrap & AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    // Toggle Navbar on mobile
+    function toggleNavbar() {
+      const nav = document.getElementById("mainNavbar");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+
+
+</body>
+
+</html>

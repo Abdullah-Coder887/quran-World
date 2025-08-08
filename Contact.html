@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Quran World Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="Assets/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b') no-repeat center center/cover;
+      backdrop-filter: blur(10px);
+    }
+
+    .contact-section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .contact-form-box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+      color: white;
+      max-width: 800px;
+      width: 100%;
+    }
+
+    .form-control {
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: white;
+    }
+
+    .form-control::placeholder {
+      color: #ccc;
+    }
+
+    .form-control:focus {
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      box-shadow: none;
+      border: 1px solid white;
+    }
+
+    .contact-info {
+      margin-top: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .contact-form-box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg main-navbar sticky-top" data-aos="fade-down">
+    <div class="container position-relative">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="Assets/logo.png" alt="Logo">
+      </a>
+      <!-- Toggler -->
+      <button class="navbar-toggler text-light" type="button" onclick="toggleNavbar()">
+        <i class="bi bi-list"></i>
+      </button>
+      <!-- Collapsible Navbar -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Close Button for Mobile -->
+        <div class="close-btn d-lg-none" onclick="toggleNavbar()">
+          <i class="bi bi-x-lg"></i>
+        </div>
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mt-4 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">ABOUT US</a></li>
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">COURSES</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="noorani-qaida.html">Noorani Qaida</a></li>
+              <li><a class="dropdown-item" href="tajweed.html">Tajweed</a></li>
+              <li><a class="dropdown-item" href="Quran-memorization.html">Quran Memorization</a></li>
+              <li><a class="dropdown-item" href="Quran-translation.html">Quran Translation</a></li>
+              <li><a class="dropdown-item" href="quran-tafseer.html">Quran Tafseer</a></li>
+              <li><a class="dropdown-item" href="hifz.html">Hifz</a></li>
+              <li><a class="dropdown-item" href="ahadees.html">Ahadees</a></li>
+              <li><a class="dropdown-item" href="fiqh.html">Fiqh</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="index.html">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">CONTACT US</a></li>
+        </ul>
+        <!-- Free Trial Button -->
+        <a href="FreeTrial/free-trial.html" class="free-trial-btn mt-3 mt-lg-0">FREE TRIAL</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Bootstrap & AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    // Toggle Navbar on mobile
+    function toggleNavbar() {
+      const nav = document.getElementById("mainNavbar");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+
+
+
+
+
+
+  <section class="contact-section">
+    <div class="contact-form-box">
+      <h2 class="text-center mb-4">Contact Us</h2>
+      <form action="contact.php" method="POST">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="col-md-6">
+            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="col-md-6">
+            <input type="text" name="phone" class="form-control" placeholder="Phone Number" required>
+          </div>
+          <div class="col-md-6">
+            <input type="text" name="subject" class="form-control" placeholder="Subject">
+          </div>
+          <div class="col-12">
+            <textarea name="message" rows="5" class="form-control" placeholder="Your Message..." required></textarea>
+          </div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-light px-5 mt-3">Send Message</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="contact-info text-center mt-4">
+        <p><strong>📍 Location:</strong> Quran World Academy, Lahore, Pakistan</p>
+        <p><strong>📧 Email:</strong> info@quranworld.com</p>
+        <p><strong>📞 Phone:</strong> +92 346 7288874</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- FOOTER START-->
+  <!-- Footer -->
+  <footer class="footer bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+
+        <!-- About -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold">
+            <img src="Assets/logo.png" alt="" srcset="" width="100" height="100" class="text-footer">Quran World
+          </h5>
+          <p class="text-light ">
+            Learn Quran online with certified teachers. Flexible timing, secure learning, and structured plans for all
+            ages.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-link me-2"></i>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html"
+                class="text-light text-decoration-none">Home</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html#about"
+                class="text-light text-decoration-none">About</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="#"
+                class="text-light text-decoration-none">Courses</a></li>
+            <!-- <li><i class="fas fa-angle-right text-warning me-2"></i><a href="#"
+                class="text-light text-decoration-none">Gallery</a></li> -->
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="contact.html"
+                class="text-light text-decoration-none">Contact</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="FreeTrial/free-trial.html"
+                class="text-light text-decoration-none">Free Trial</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-headset me-2"></i>Contact Us</h5>
+          <p><i class="fas fa-phone-alt text-footer me-2"></i>+92 302 9252246</p>
+          <p><i class="fas fa-envelope text-footer me-2"></i>info@quranworld.com</p>
+          <p><i class="fas fa-map-marker-alt text-footer me-2"></i>Lahore, Pakistan</p>
+
+          <!-- Social Media -->
+          <div class="mt-3">
+            <a href="#" class="social-icon facebook me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram me-3 fs-5"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon twitter me-3 fs-5"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon youtube fs-5"><i class="fab fa-youtube"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <hr class="bg-secondary" />
+
+      <div class="text-center text-light">
+        &copy; <span id="year"></span> Quran World. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+
+</body>
+</html>

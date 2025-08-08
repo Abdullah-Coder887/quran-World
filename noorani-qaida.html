@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noorani Qaida</title>
+    <link rel="icon" type="image/png" href="Assets/logo.png">
+<link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .bg-img-1 {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                  url('Assets/bg1.png') center/cover no-repeat;
+      padding: 100px 0;
+      color: white;
+      height: 70vh !important;
+    }
+    .main-1-heading {
+      font-size: 48px;
+      font-weight: bold;
+    }
+    .main-data-heading {
+      font-size: 30px;
+      font-weight: 600;
+    }
+    .main-data-para {
+      font-size: 16px;
+      margin-bottom: 15px;
+      color: #444;
+    }
+    .ul, .card-content {
+      list-style-type: none;
+      padding: 0;
+    }
+    .li {
+      margin-bottom: 20px;
+    }
+    .h2-main {
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .p-main {
+      font-size: 15px;
+      color: #555;
+    }
+    .lists {
+      font-size: 16px;
+      margin: 10px 0;
+      color: #333;
+    }
+    .h1-heading {
+      font-weight: bold;
+      font-size: 32px;
+    }
+    .img1 {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .nav-link{
+      color: #ffff !important;
+    }
+    .nav-link:hover{
+      color: #4f8784 !important;
+    }
+    @media (min-width: 992px) {
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+.dropdown-menu {
+  background-color: #1a1a1a;
+  border: none;
+}
+.dropdown-item {
+  color: white;
+}
+.dropdown-item:hover {
+  background-color: #ffc107;
+  color: black;
+}
+/* Mobile styles */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 80%;
+    background-color: #1a1a1a;
+    z-index: 9999;
+    padding: 2rem;
+    transition: right 0.4s ease;
+  }
+  .navbar-collapse.show {
+    right: 0;
+  }
+  .navbar-toggler {
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+  }
+  .close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    z-index: 10000;
+  }
+}
+
+
+
+  </style>
+
+ <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .bg-image-10 {
+      min-height: 100vh;
+      background: url('Assets/bg9.png') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 15px;
+    }
+
+    .course-contact-form {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 15px;
+      padding: 40px 30px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    }
+
+    .course-contact-form h1.main-1-heading- {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #fff;
+      text-align: center;
+    }
+
+    .feature-box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .feature-box img.course-imagess {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+    }
+
+    .feature-box h1.main-1-heading-- {
+      font-size: 1.5rem;
+      margin-left: 15px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .feature-box {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .feature-box h1 {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+    }
+  </style>
+
+
+
+</head>
+<body>
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top" data-aos="fade-down">
+    <div class="container position-relative">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="Assets/logo.png" alt="Logo">
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler text-light" type="button" onclick="toggleNavbar()">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Collapsible Navbar -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Close Button for Mobile -->
+        <div class="close-btn d-lg-none" onclick="toggleNavbar()">
+          <i class="bi bi-x-lg"></i>
+        </div>
+
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mt-4 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">ABOUT US</a></li>
+
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">COURSES</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="noorani-qaida.html">Noorani Qaida</a></li>
+              <li><a class="dropdown-item" href="tajweed.html">Tajweed</a></li>
+              <li><a class="dropdown-item" href="Quran-memorization.html">Quran Memorization</a></li>
+              <li><a class="dropdown-item" href="Quran-translation.html">Quran Translation</a></li>
+              <li><a class="dropdown-item" href="quran-tafseer.html">Quran Tafseer</a></li>
+              <li><a class="dropdown-item" href="hifz.html">Hifz</a></li>
+              <li><a class="dropdown-item" href="ahadees.html">Ahadees</a></li>
+              <li><a class="dropdown-item" href="fiqh.html">Fiqh</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="index.html#pricing">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+        </ul>
+        <!-- Free Trial Button -->
+        <a href="FreeTrial/free-trial.html" class="free-trial-btn mt-3 mt-lg-0">FREE TRIAL</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap & AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Toggle Navbar on mobile
+    function toggleNavbar() {
+      const nav = document.getElementById("mainNavbar");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+
+
+
+  <!-- Hero Section -->
+  <div class="container-fluid bg-img-1 text-center">
+    <h1 class="main-1-heading">Basic Qaida For <br /> Beginners</h1>
+  </div>
+
+  <!-- Intro Section -->
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-lg-6">
+        <h1 class="main-data-heading">Basic Qaida For Beginners</h1>
+        <p class="main-data-para">
+         Learning Noorani Qaida is a great way to start learning how to read the Quran with proper pronunciation and Tajweed rules.
+It serves as a foundational step for beginners, especially children and new learners, to develop strong Quranic reading skills. Noorani Qaida introduces Arabic letters, their correct articulation (Makharij), and how to join them to form words. It also gradually incorporates Tajweed rules such as Ghunnah, Ikhfa, Idghaam, and Qalqalah, allowing learners to pronounce the Quran correctly and beautifully.
+        </p>
+        <p class="main-data-para">
+The Noorani Qaida typically follows a structured outline to teach beginners how to read the Quran.
+The lessons start with the Arabic alphabet, then move on to short vowels (Harakat), long vowels (Madd), Sukoon, Tanween, and Shaddah. Each step is designed to build on the previous one, helping students progress smoothly from basic sounds to full verses. Through regular practice and repetition, students develop fluency and confidence in Quranic recitation.</p>
+  <p class="main-data-para">
+This structured method ensures that learners not only recognize Arabic letters and words but also understand how to apply essential Tajweed rules correctly. By the end of the Noorani Qaida, most students are well-prepared to begin reading the Holy Quran with proper pronunciation and rhythm, fulfilling the important obligation of reciting it the way it was revealed.
+        </p>
+      </div>
+      <div class="col-lg-6">
+        <img src="Assets/noorani Qaida.jpeg" height="500" class="img1" alt="Noorani Qaida Image">
+      </div>
+    </div>
+  </div>
+
+  <!-- Course Topics Section -->
+  <div class="container mt-5">
+    <div class="row mt-5">
+      <div class="col-lg-6">
+        <ul class="ul" data-aos="fade-right">
+          <li class="li">
+            <h2 class="h2-main">Harakaat (Short Vowels):</h2>
+            <p class="p-main">Learners are introduced to the three short vowels...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Tanween and Noon Sakinah Rules:</h2>
+            <p class="p-main">Rules related to the pronunciation of the noon sakinah and tanween...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Madd Rules:</h2>
+            <p class="p-main">Includes madd tabee'i (natural) and madd munfasil (separated)...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Sukoon and Shaddah Rules:</h2>
+            <p class="p-main">Covers how sukoon and shaddah affect pronunciation...</p>
+          </li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <ul data-aos="fade-left">
+          <li class="li">
+            <h2 class="h2-main">Tajweed Rules:</h2>
+            <p class="p-main">Basic rules like idghaam, ikhfaa, and pronunciation techniques...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Practice Exercises:</h2>
+            <p class="p-main">Exercises to reinforce learning and apply rules...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Reading Exercises:</h2>
+            <p class="p-main">Verses to practice Quranic recitation...</p>
+          </li>
+          <li class="li">
+            <h2 class="h2-main">Revision and Mastery:</h2>
+            <p class="p-main">Includes revision and tips for mastery...</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Learn List Section -->
+  <div class="container mt-5">
+    <h1 class="h1-heading text-center mt-4">In the Reading Noorani Qaida Basics <br /> course, you’ll learn:</h1>
+    <div class="row">
+      <div class="col-lg-6">
+        <ul class="card-content ms-4">
+          <li class="lists">The Arabic Alphabet</li>
+          <li class="lists">Arabic diacritics</li>
+          <li class="lists">Letters Forms</li>
+          <li class="lists">Vowels</li>
+          <li class="lists">Sukun</li>
+        </ul>
+      </div>
+      <div class="col-lg-6">
+        <ul class="card-content ms-4">
+          <li class="lists">Shaddah</li>
+          <li class="lists">Madd – Lengthening</li>
+          <li class="lists">Shaddah with Tanween</li>
+          <li class="lists">Laam rules</li>
+          <li class="lists">AlifulWasl rules</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="bg-image-10">
+    <div class="course-contact-form" data-aos="zoom-in">
+
+      <h1 class="main-1-heading-">Course Features</h1>
+
+      <div class="feature-box">
+        <img src="assets/certificate-400x400.png" class="course-imagess" alt="Certificate" />
+        <h1 class="main-1-heading--">Completion Certificates</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/free-400x4001.png" class="course-imagess" alt="Free Trial" />
+        <h1 class="main-1-heading--">Free Trial Class</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/muslim-teacher-near-blackboard-back-cshool-illustration_567314-158-400x400.webp" class="course-imagess" alt="Qualified Teachers" />
+        <h1 class="main-1-heading--">Qualified Teachers</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/24-hours-400x400.png" class="course-imagess" alt="24/7 Availability" />
+        <h1 class="main-1-heading--">24/7 Availability</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/videoconference-400x400.png" class="course-imagess" alt="Live Classes" />
+        <h1 class="main-1-heading--">Live Classes</h1>
+      </div>
+
+    </div>
+  </div>
+
+
+
+<!-- FOOTER START-->
+  <!-- Footer -->
+  <footer class="footer bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+
+        <!-- About -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold">
+            <img src="Assets/logo.png" alt="" srcset="" width="100" height="100" class="text-footer">Quran World
+          </h5>
+          <p class="text-light ">
+            Learn Quran online with certified teachers. Flexible timing, secure learning, and structured plans for all
+            ages.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-link me-2"></i>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html"
+                class="text-light text-decoration-none">Home</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html#about"
+                class="text-light text-decoration-none">About</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="#"
+                class="text-light text-decoration-none">Courses</a></li>
+            <!-- <li><i class="fas fa-angle-right text-warning me-2"></i><a href="#"
+                class="text-light text-decoration-none">Gallery</a></li> -->
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="contact.html"
+                class="text-light text-decoration-none">Contact</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="FreeTrial/free-trial.html"
+                class="text-light text-decoration-none">Free Trial</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-headset me-2"></i>Contact Us</h5>
+          <p><i class="fas fa-phone-alt text-footer me-2"></i>+92 302 9252246</p>
+          <p><i class="fas fa-envelope text-footer me-2"></i>info@quranworld.com</p>
+          <p><i class="fas fa-map-marker-alt text-footer me-2"></i>Lahore, Pakistan</p>
+
+          <!-- Social Media -->
+          <div class="mt-3">
+            <a href="#" class="social-icon facebook me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram me-3 fs-5"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon twitter me-3 fs-5"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon youtube fs-5"><i class="fab fa-youtube"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <hr class="bg-secondary" />
+
+      <div class="text-center text-light">
+        &copy; <span id="year"></span> Quran World. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+
+  <!-- Optional: Add Course Features, Pricing Cards, etc. -->
+  <!-- Add more HTML here if needed for CourseFeatures, CourseCard, etc. -->
+
+  <!-- Bootstrap JS and AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 2000 });
+  </script>
+  
+
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

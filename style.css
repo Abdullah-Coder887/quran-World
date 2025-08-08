@@ -1,0 +1,329 @@
+.top-bar {
+  background-color: #000;
+  color: white;
+  padding: 5px 0;
+  font-size: 14px;
+}
+.top-bar a {
+  color: white;
+  margin-left: 10px;
+  text-decoration: none;
+}
+/* Main Navbar */
+.main-navbar {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 10px 0;
+  z-index: 1050;
+}
+.navbar-brand img {
+  height: 80px;
+}
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin: 0 8px;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #4f8784 !;
+}
+.nav-link:hover,
+.nav-link:focus {
+  color: #4f8784 !important;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #4f8784;
+  transition: width 0.3s ease-in-out;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+.free-trial-btn {
+  border: 1px solid #4f8784;
+  color: #4f8784;
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+  text-decoration: none;
+
+}
+.free-trial-btn:hover {
+  background-color: #4f8784;
+  color: black;
+}
+/* Dropdown on hover (Desktop only) */
+@media (min-width: 992px) {
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+.dropdown-menu {
+  background-color: #1a1a1a;
+  border: none;
+}
+.dropdown-item {
+  color: white;
+}
+.dropdown-item:hover {
+  background-color: #ffc107;
+  color: black;
+}
+/* Mobile styles */
+@media (max-width: 992px) {
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 80%;
+    background-color: #1a1a1a;
+    z-index: 9999;
+    padding: 2rem;
+    transition: right 0.4s ease;
+  }
+  .navbar-collapse.show {
+    right: 0;
+  }
+  .navbar-toggler {
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+  }
+  .close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    z-index: 10000;
+  }
+}
+/* HERO SECTION */
+/* Fullscreen Hero Section */
+#hero {
+  position: relative;
+  height: 90vh !important;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  transition: background-image 2s linear;
+  overflow: hidden;
+}
+#hero .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+#hero .content {
+  position: relative;
+  z-index: 2;
+}
+.btn {
+  font-size: 1rem;
+  padding: 10px 20px;
+  border-radius: 30px;
+}
+.hero-btn {
+  background-color: #4f8784;
+}
+.hero-btn:hover {
+  background-color: #f6dab4 !important;
+}
+/* ABOUT SECTION */
+.about-section {
+  font-family: 'Segoe UI', sans-serif;
+}
+.about-section h2 {
+  font-size: 2.5rem;
+  color: #4e8381 !important;
+}
+.about-section p {
+  font-size: 1rem;
+  color: #333;
+}
+/* WHY CHOUSE US */
+.why-choose-heading {
+  color: #4e8381 !important;
+}
+.why-choose-para {
+  color: #000 !important;
+}
+.why-card {
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.why-card:hover {
+  transform: scale(1.05);
+}
+
+.icon-color {
+  color: #4f8784;
+}
+/* COURSE CARDS */
+.course-card {
+  transition: transform 0.3s ease;
+}
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.card-title {
+  color: #4f8784;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.course-heading {
+  color: #4f8784;
+}
+.text-card {
+  color: #0000 !important;
+}
+.btn-course {
+  font-size: 0.875rem;
+  outline-color: #4f8784 !important;
+  outline-style: solid !important;
+  outline-width: 1px;
+  /* background-color:#4f8784 !important ; */
+}
+.btn-course-free-trial {
+  background-color: #4f8784;
+}
+.btn-course:hover {
+  background-color: #4f8784;
+  color: #ffff;
+  transition: 1s linear;
+}
+/* PRICING */
+.pricing-section {
+  background: #f8f9fa;
+  padding: 60px 0;
+}
+.text-Pricing-heading {
+  color: #4f8784 !important;
+}
+.icon-pricing {
+  color: #4f8784;
+}
+.pricing-card {
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+.pricing-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+.pricing-icon {
+  font-size: 40px;
+  color: #4f8784 !important;
+  margin-bottom: 15px;
+}
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.feature-list li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.btn-pricing {
+  background-color: #4f8784;
+  color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-pricing:hover {
+  background-color: #145c40;
+  color: #fff;
+}
+/* FAQS SECTION */
+.faq-section {
+  background-color: #f9f9f9;
+  padding: 60px 20px;
+}
+.text-heading-faqs {
+  color: #4f8784;
+}
+.faq-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.text-success- {
+  color: #4f8784;
+}
+.accordion-button:not(.collapsed) {
+  color: #4f8784 !important;
+  background-color: #e6f4ec;
+}
+.accordion-button:focus {
+  box-shadow: none;
+}
+.accordion-item {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+.accordion-button::after {
+  font-family: "Font Awesome 6 Free";
+  content: "\f107";
+  font-weight: 900;
+  background-image: none !important;
+  transform: rotate(0deg);
+}
+.accordion-button.collapsed::after {
+  transform: rotate(0deg);
+}
+/* FOOTER */
+.text-muted {
+  color: #fff !important;
+}
+.footer a:hover {
+  color: #4f8784;
+  transition: 0.3s ease;
+}
+.text-footer {
+  color: #4f8784;
+}
+/* General transition */
+.social-icon {
+  color: white;
+  transition: color 0.3s ease;
+}
+/* Facebook hover */
+.social-icon.facebook:hover {
+  color: #1877f2;
+}
+/* Instagram hover */
+.social-icon.instagram:hover {
+  color: #e4405f;
+}
+/* Twitter hover */
+.social-icon.twitter:hover {
+  color: #1da1f2;
+}
+/* YouTube hover */
+.social-icon.youtube:hover {
+  color: #ff0000;
+}

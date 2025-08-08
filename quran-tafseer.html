@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Quran Tafseer</title>
+    <link rel="icon" type="image/png" href="Assets/logo.png">
+
+      <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .bg-img-4 {
+      background: url('Assets/bg8.png') center/cover no-repeat;
+      padding: 120px 0;
+      color: white;
+      height: 70vh !important;
+    }
+
+    .main-1-heading {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .main-data-hrading {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+
+    .main-data-para {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .h1-heading {
+      font-weight: bold;
+      margin-top: 50px;
+      font-size: 2rem;
+    }
+
+    .card-content {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .lists {
+      font-size: 1rem;
+      padding: 10px 0;
+      position: relative;
+      padding-left: 25px;
+    }
+
+    .lists::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .bg-image-10 {
+      min-height: 100vh;
+      background: url('Assets/bg9.png') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 15px;
+    }
+
+    .course-contact-form {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 15px;
+      padding: 40px 30px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    }
+
+    .course-contact-form h1.main-1-heading- {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #fff;
+      text-align: center;
+    }
+
+    .feature-box {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .feature-box img.course-imagess {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+    }
+
+    .feature-box h1.main-1-heading-- {
+      font-size: 1.5rem;
+      margin-left: 15px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .feature-box {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .feature-box h1 {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+    }
+  </style>
+
+
+</head>
+<body>
+
+
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top" data-aos="fade-down">
+    <div class="container position-relative">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="Assets/logo.png" alt="Logo">
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" onclick="toggleNavbar()">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Collapsible Navbar -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Close Button for Mobile -->
+        <div class="close-btn d-lg-none" onclick="toggleNavbar()">
+          <i class="bi bi-x-lg"></i>
+        </div>
+
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mt-4 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">ABOUT US</a></li>
+
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">COURSES</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="noorani-qaida.html">Noorani Qaida</a></li>
+              <li><a class="dropdown-item" href="tajweed.html">Tajweed</a></li>
+              <li><a class="dropdown-item" href="Quran-memorization.html">Quran Memorization</a></li>
+              <li><a class="dropdown-item" href="Quran-translation.html">Quran Translation</a></li>
+              <li><a class="dropdown-item" href="quran-tafseer.html">Quran Tafseer</a></li>
+              <li><a class="dropdown-item" href="hifz.html">Hifz</a></li>
+              <li><a class="dropdown-item" href="ahadees.html">Ahadees</a></li>
+              <li><a class="dropdown-item" href="fiqh.html">Fiqh</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="index.html#pricing">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+        </ul>
+        <!-- Free Trial Button -->
+        <a href="FreeTrial/free-trial.html" class="free-trial-btn mt-3 mt-lg-0">FREE TRIAL</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap & AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Toggle Navbar on mobile
+    function toggleNavbar() {
+      const nav = document.getElementById("mainNavbar");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+
+
+
+
+
+  
+
+  <!-- Banner Section -->
+  <div class="container-fluid bg-img-4 text-center text-white">
+    <h1 class="main-1-heading">Online Quran Tafseer</h1>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container mt-5" data-aos="fade-up">
+    <h1 class="main-data-hrading">Online Quran Tafseer Course</h1>
+    <p class="main-data-para">
+     To deliver the <strong>Tafseer of the Holy Quran </strong>  in the most authentic and comprehensive way, Quran World Institute offers a deeply insightful Online Quran Tafseer Course guided by expert and highly qualified scholars. These instructors are well-versed in classical Tafsir literature and hold firm command over Arabic, Tajweed, and Islamic sciences.
+    </p>
+    <h1 class="main-data-hrading">Embark on Your Divine Journey Today</h1>
+    <p class="main-data-para">
+    Our Tafseer is primarily based on Tafsir Ibn Kathir, one of the most renowned and widely accepted sources in the Islamic world. We also incorporate insights from other authentic tafaseer such as Tafsir al-Jalalayn, Tafsir al-Qurtubi, and Tafsir al-Tabari to provide a rich and balanced understanding of each verse. This approach ensures that students receive a clear, contextual, and spiritually uplifting explanation of the Quranic message.
+    </p>
+    <p class="main-data-para">Whether you're seeking to understand the Quran on a deeper level, strengthen your relationship with Allah (SWT), or prepare for dawah and teaching, this course equips you with powerful knowledge, reflection, and application</p>
+  </div>
+
+  <!-- Learning Outcomes -->
+  <div class="container" data-aos="zoom-in">
+    <h1 class="text-center h1-heading">In the Tafseer Quran course, you’ll learn:</h1>
+    <div class="row">
+      <div class="col-md-6">
+        <ul class="card-content ms-4">
+          <li class="lists">Understanding the science of Tafseer Al Quran</li>
+          <li class="lists">Meaning of verses word by word</li>
+          <li class="lists">The contextual meaning of the Word</li>
+          <li class="lists">Learn Islamic laws</li>
+          <li class="lists">Skills in scholarly writings</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <ul class="card-content ms-4">
+          <li class="lists">The sophistic and complicated ideas through the oral display</li>
+          <li class="lists">Quranic explanations in Arabic</li>
+          <li class="lists">Explain each and every Sura and its verses with other parts of the Quran and Hadees</li>
+          <li class="lists">Understand the commands of Allah (SWT)</li>
+          <li class="lists">The Shaddah</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+   <div class="bg-image-10">
+    <div class="course-contact-form" data-aos="zoom-in">
+
+      <h1 class="main-1-heading-">Course Features</h1>
+
+      <div class="feature-box">
+        <img src="assets/certificate-400x400.png" class="course-imagess" alt="Certificate" />
+        <h1 class="main-1-heading--">Completion Certificates</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/free-400x4001.png" class="course-imagess" alt="Free Trial" />
+        <h1 class="main-1-heading--">Free Trial Class</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/muslim-teacher-near-blackboard-back-cshool-illustration_567314-158-400x400.webp" class="course-imagess" alt="Qualified Teachers" />
+        <h1 class="main-1-heading--">Qualified Teachers</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/24-hours-400x400.png" class="course-imagess" alt="24/7 Availability" />
+        <h1 class="main-1-heading--">24/7 Availability</h1>
+      </div>
+
+      <div class="feature-box">
+        <img src="assets/videoconference-400x400.png" class="course-imagess" alt="Live Classes" />
+        <h1 class="main-1-heading--">Live Classes</h1>
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <!-- FOOTER START-->
+  <!-- Footer -->
+  <footer class="footer bg-dark text-light pt-5 pb-4">
+    <div class="container">
+      <div class="row">
+
+        <!-- About -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold">
+            <img src="Assets/logo.png" alt="" srcset="" width="100" height="100" class="text-footer">Quran World
+          </h5>
+          <p class="text-muted ">
+            Learn Quran online with certified teachers. Flexible timing, secure learning, and structured plans for all
+            ages.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-link me-2"></i>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html"
+                class="text-light text-decoration-none">Home</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="index.html#about"
+                class="text-light text-decoration-none">About</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="#"
+                class="text-light text-decoration-none">Courses</a></li>
+            <!-- <li><i class="fas fa-angle-right text-warning me-2"></i><a href="#"
+                class="text-light text-decoration-none">Gallery</a></li> -->
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="contact.html"
+                class="text-light text-decoration-none">Contact</a></li>
+            <li><i class="fas fa-angle-right text-footer me-2"></i><a href="FreeTrial/free-trial.html"
+                class="text-light text-decoration-none">Free Trial</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-footer fw-bold"><i class="fas fa-headset me-2"></i>Contact Us</h5>
+          <p><i class="fas fa-phone-alt text-footer me-2"></i>+92 302 9252246</p>
+          <p><i class="fas fa-envelope text-footer me-2"></i>info@quranworld.com</p>
+          <p><i class="fas fa-map-marker-alt text-footer me-2"></i>Lahore, Pakistan</p>
+
+          <!-- Social Media -->
+          <div class="mt-3">
+            <a href="#" class="social-icon facebook me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram me-3 fs-5"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon twitter me-3 fs-5"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon youtube fs-5"><i class="fab fa-youtube"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <hr class="bg-secondary" />
+
+      <div class="text-center text-muted">
+        &copy; <span id="year"></span> Quran World. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+
+
+
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

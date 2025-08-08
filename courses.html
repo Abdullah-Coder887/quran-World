@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>eQuran Academy – All Courses</title>
+    <link rel="icon" type="image/png" href="Assets/logo.png">
+
+<link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      /* background-color: #f8f9fa; */
+    }
+    .course-header {
+      background: linear-gradient(to right, #0d6efd, #6610f2);
+      /* color: white; */
+      padding: 50px 20px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .course-section {
+      padding: 50px 20px;
+      border-bottom: 1px solid #ccc;
+    }
+    .btn-enroll {
+      background-color: #198754;
+      color: white;
+    }
+    .btn-enroll:hover {
+      background-color: #157347;
+    }
+    .course-img {
+      max-height: 320px;
+      object-fit: cover;
+      width: 100%;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div><strong>QURAN WORLD ONLINE ACADEMY</strong></div>
+      <div>
+        <i class="bi bi-telephone-fill"></i> +923029252246
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top" data-aos="fade-down">
+    <div class="container position-relative">
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="Assets/logo.png" alt="Logo">
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" onclick="toggleNavbar()">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Collapsible Navbar -->
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Close Button for Mobile -->
+        <div class="close-btn d-lg-none" onclick="toggleNavbar()">
+          <i class="bi bi-x-lg"></i>
+        </div>
+
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 mt-4 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+
+          <!-- Courses Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">COURSES</a>
+            <ul class="dropdown-menu" aria-labelledby="coursesDropdown">
+              <li><a class="dropdown-item" href="courses.html">noorani-qaida</a></li>
+              <li><a class="dropdown-item" href="#">Tajweed</a></li>
+              <li><a class="dropdown-item" href="#">Memorization</a></li>
+              <li><a class="dropdown-item" href="#">Quran Reading</a></li>
+              <li><a class="dropdown-item" href="#">Tajweed</a></li>
+              <li><a class="dropdown-item" href="#">Memorization</a></li>
+              <li><a class="dropdown-item" href="#">Quran Reading</a></li>
+              <li><a class="dropdown-item" href="#">Tajweed</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="#">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">CONTACT US</a></li>
+        </ul>
+        <!-- Free Trial Button -->
+        <a href="#" class="free-trial-btn mt-3 mt-lg-0">FREE TRIAL</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bootstrap & AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Toggle Navbar on mobile
+    function toggleNavbar() {
+      const nav = document.getElementById("mainNavbar");
+      nav.classList.toggle("show");
+    }
+  </script>
+
+
+
+  <!-- Hero Section with Background Image Slider -->
+  <!-- <section class="hero-slider" id="home">
+    <div class="overlay">
+      <div class="hero-content text-center text-white">
+        <h1 data-aos="zoom-in">Welcome to Quran World</h1>
+        <p data-aos="fade-up" data-aos-delay="500">Learn Quran Online with Expert Tutors</p>
+      </div>
+    </div>
+  </section> -->
+  <!-- Hero Section
+  <section id="hero" class="d-flex align-items-center justify-content-center text-center text-white">
+    <div class="overlay"></div>
+    <div class="content container" data-aos="zoom-in">
+      <h1 class="display-4 fw-bold">Welcome to Quran World</h1>
+      <p class="lead">Learn Quran online with certified and experienced teachers from anywhere in the world.</p>
+      <div class="mt-4">
+        <a href="#" class="btn btn-warning btn-outline-light me-3 hero-btn">Join Now</a>
+        <a href="#about" class="btn btn-outline-light hero-btn">Learn More</a>
+      </div>
+    </div>
+  </section> -->
+
+
+
+  <style>
+    .hero-slider {
+      position: relative;
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: background-image 1s ease-in-out;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+
+    .hero-content {
+      z-index: 3;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+  </style>
+
+  <script>
+    // Array of background image URLs
+    const images = [
+      "Assets/1.png",
+      "Assets/2.png",
+      "Assets/3.png",
+      "Assets/4.png"
+    ];
+
+    let currentIndex = 0;
+    const heroSection = document.querySelector('.hero-slider');
+
+    function changeBackground() {
+      heroSection.style.backgroundImage = `url('${images[currentIndex]}')`;
+      currentIndex = (currentIndex + 1) % images.length;
+    }
+
+    // Start slideshow
+    changeBackground(); // set first image immediately
+    setInterval(changeBackground, 2000); // change every 2 seconds
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Main Page Header -->
+<div class="text-center bg-dark text-white py-5 mb-4" data-aos="zoom-in">
+  <h1>eQuran Academy – All Courses</h1>
+  <p class="lead">Choose the right path of Quranic learning</p>
+</div>
+
+<!-- COURSE 1: Noorani Qaida -->
+<section class="course-section" id="noorani-qaida">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://i.imgur.com/7ZqZ4rC.png" alt="Noorani Qaida" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <h2>Noorani Qaida</h2>
+        <p>Start your Quran journey by learning the Arabic alphabet and pronunciation. This course is specially designed for beginners, especially children and new learners.</p>
+        <ul>
+          <li>Arabic letters & sounds</li>
+          <li>Makharij (pronunciation points)</li>
+          <li>Basic reading techniques</li>
+          <li>Practice with joining letters</li>
+        </ul>
+        <p><strong>Duration:</strong> 2–3 months | Flexible schedule</p>
+        <a href="free-trial.html" class="btn btn-enroll">Start Free Trial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- COURSE 2: Nazra Quran -->
+<section class="course-section bg-light" id="nazra-quran">
+  <div class="container">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6" data-aos="fade-left">
+        <img src="https://i.imgur.com/QsZrZBg.png" alt="Nazra Quran" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>Nazra Quran</h2>
+        <p>This course is for students who already know how to pronounce Arabic letters and want to start reading the Quran fluently with correct pronunciation.</p>
+        <ul>
+          <li>Fluent Quran recitation</li>
+          <li>Correct reading with stopping rules</li>
+          <li>Apply basic Tajweed</li>
+          <li>Daily practice and revisions</li>
+        </ul>
+        <p><strong>Duration:</strong> 3–6 months | 4–5 classes per week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Start Free Trial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- COURSE 3: Hifz-ul-Quran -->
+<section class="course-section" id="hifz-quran">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://i.imgur.com/gD8HibR.png" alt="Hifz Quran" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <h2>Hifz-ul-Quran</h2>
+        <p>Memorize the Holy Quran with proper guidance, supervision, and a structured plan tailored to your pace and capability.</p>
+        <ul>
+          <li>Custom memorization plan</li>
+          <li>Daily & weekly revision schedules</li>
+          <li>1-on-1 sessions with Hafiz teachers</li>
+          <li>Monthly tests to evaluate progress</li>
+        </ul>
+        <p><strong>Duration:</strong> 1–3 years (customized) | 5–6 sessions/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- COURSE 4: Tajweed -->
+<section class="course-section bg-light" id="tajweed-quran">
+  <div class="container">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6" data-aos="fade-left">
+        <img src="https://i.imgur.com/HvTOqBk.png" alt="Tajweed" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>Tajweed-ul-Quran</h2>
+        <p>This course teaches all the essential Tajweed rules required to recite the Quran in the way it was revealed to Prophet Muhammad ﷺ.</p>
+        <ul>
+          <li>Makharij of Arabic letters</li>
+          <li>Rules of Noon Sakinah & Meem Sakinah</li>
+          <li>Madd, Qalqalah, and Idghaam rules</li>
+          <li>Practical Tajweed application</li>
+        </ul>
+        <p><strong>Duration:</strong> 3–4 months | 4 classes/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- COURSE 5: Translation of Quran -->
+<section class="course-section" id="translation-quran">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://i.imgur.com/IduY4aZ.png" alt="Quran Translation" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <h2>Translation of Quran</h2>
+        <p>This course enables students to understand the Quran by reading its meanings in Urdu or English. Students gain a deeper connection with the message of the Quran.</p>
+        <ul>
+          <li>Word-by-word and Ayah-by-Ayah translation</li>
+          <li>Understand message and wisdom of verses</li>
+          <li>Basic Arabic grammar included</li>
+          <li>Focus on practical life applications</li>
+        </ul>
+        <p><strong>Duration:</strong> 4–6 months | 3–4 classes/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- COURSE 6: Tafseer of Quran -->
+<section class="course-section bg-light" id="tafseer-quran">
+  <div class="container">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6" data-aos="fade-left">
+        <img src="https://i.imgur.com/M5AVFxM.png" alt="Tafseer" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>Tafseer of Quran</h2>
+        <p>This course explains the deeper meanings of the Quran with historical background, context of revelation, and explanation by renowned scholars.</p>
+        <ul>
+          <li>Verse explanation (Tafsir Ibn Kathir & others)</li>
+          <li>Context of revelation (Asbab al-Nuzul)</li>
+          <li>Lessons for today’s world</li>
+          <li>Student Q&A after each lesson</li>
+        </ul>
+        <p><strong>Duration:</strong> 6–12 months | 2–3 sessions/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Start Learning</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- COURSE 7: Quran with Hadith -->
+<section class="course-section" id="quran-hadith">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <img src="https://i.imgur.com/b0MSeXY.png" alt="Quran Hadith" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <h2>Quran with Hadith</h2>
+        <p>This course helps students understand how the Hadith explains and complements the Quran. Learn Sunnah in light of Quranic verses.</p>
+        <ul>
+          <li>Explanation of verses via Hadith</li>
+          <li>Fiqh and real-life applications</li>
+          <li>Memorize key Hadiths with meaning</li>
+          <li>Understand Islamic rulings</li>
+        </ul>
+        <p><strong>Duration:</strong> 4 months | 2–3 sessions/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- COURSE 8: Arabic Grammar -->
+<section class="course-section bg-light" id="arabic-grammar">
+  <div class="container">
+    <div class="row align-items-center flex-md-row-reverse">
+      <div class="col-md-6" data-aos="fade-left">
+        <img src="https://i.imgur.com/fXLLujU.png" alt="Arabic Grammar" class="img-fluid course-img shadow" />
+      </div>
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>Arabic Grammar</h2>
+        <p>This course builds the foundation of Arabic language to help students understand the Quran directly without translation.</p>
+        <ul>
+          <li>Basic to intermediate Nahw & Sarf</li>
+          <li>Arabic sentence structures</li>
+          <li>Verb forms and root words</li>
+          <li>Live examples from Quran</li>
+        </ul>
+        <p><strong>Duration:</strong> 5–8 months | 3–4 sessions/week</p>
+        <a href="free-trial.html" class="btn btn-enroll">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-4 mt-5" data-aos="fade-up">
+  <p class="mb-0">&copy; 2025 eQuran Academy. All rights reserved.</p>
+</footer>
+
+<!-- BOOTSTRAP + AOS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000 });
+</script>
+</body>
+</html>
+
